@@ -1,0 +1,24 @@
+/**
+* lmclus
+*
+* Hannah Aizenmanm, 2012
+*
+**/
+
+either use the included setup_venv script to create a virtual env with
+all the dependencies or install:
+
+python2.7 (or at least, it's only been tested against 2.7)
+numpy 1.6.1 or greater
+scipy 0.10.0 or greater
+matplotlib 1.0.1 or greater (testing)
+coverage (testing)
+sphinx (documentation)
+
+Install:
+python setup.py install
+
+To generate the docs:
+
+cd docs
+make html
